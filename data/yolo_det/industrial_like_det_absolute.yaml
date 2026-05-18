@@ -1,0 +1,8 @@
+path: /home/jovyan/AUT-RUB_CV4IS_Exercise_3/data/yolo_det
+train: images/train
+val: images/val
+names:
+  0: bolt
+  1: washer
+  2: scratch
+  3: contamination
